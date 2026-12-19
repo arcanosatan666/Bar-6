@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/arcanosatan666/Bar-6/blob/1f32058f857ef3a8db40079d98b663f280930091/arte-divulgacao-1024x500.png" width="128" alt="Ícone do Barra de Status: barra de status estilo iOS 27 com sinal, Wi-Fi e bateria"/>
+<img src="arte-divulgacao-1024x500.png" width="128" alt="Ícone do Barra de Status: barra de status estilo iOS 27 com sinal, Wi-Fi e bateria"/>
 
 # Barra de Status
 
